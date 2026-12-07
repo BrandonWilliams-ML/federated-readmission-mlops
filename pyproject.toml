@@ -1,0 +1,13 @@
+[project]
+name = "federated-readmission-platform"
+version = "1.0.0"
+description = "Patient-level readmission prediction with centralized and differentially private federated baselines"
+requires-python = ">=3.10,<3.13"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

@@ -1,0 +1,2452 @@
+{
+  "42": {
+    "centralized_nn": {
+      "experiment_type": "centralized_neural_network",
+      "condition": "centralized_nn",
+      "random_state": 42,
+      "dp_enabled": false,
+      "client_partition": "not_applicable",
+      "epochs": 3,
+      "batch_size": 256,
+      "threshold": 0.3954737275838852,
+      "class_counts": [
+        63492,
+        7834
+      ],
+      "class_weights": [
+        0.5616928339004517,
+        4.552335739135742
+      ],
+      "test_metrics": {
+        "pr_auc": 0.21069323602396497,
+        "roc_auc": 0.6682560517371038,
+        "precision": 0.14346722068328716,
+        "recall": 0.7570036540803897,
+        "f1": 0.24121870754900057,
+        "f2": 0.40802258403361347,
+        "confusion_matrix": [
+          [
+            6045,
+            7421
+          ],
+          [
+            399,
+            1243
+          ]
+        ],
+        "predicted_positive_count": 8664,
+        "actual_positive_count": 1642
+      },
+      "model_path": "/home/Work/federated-readmission-platform/experiments/results/ablation_multiseed/seed_42/centralized_nn/centralized_nn_model.pt",
+      "reused_existing_reference": false
+    },
+    "federated_no_dp_non_iid": {
+      "experiment_type": "federated_fedavg",
+      "random_state": 42,
+      "deterministic_training": true,
+      "dp_enabled": false,
+      "client_partition": "dirichlet",
+      "test_metrics": {
+        "pr_auc": 0.20381185264820806,
+        "roc_auc": 0.6659406837412326,
+        "precision": 0.14963638604708493,
+        "recall": 0.7393422655298416,
+        "f1": 0.24889800102511533,
+        "f2": 0.4134595735985287,
+        "confusion_matrix": [
+          [
+            6567,
+            6899
+          ],
+          [
+            428,
+            1214
+          ]
+        ],
+        "predicted_positive_count": 8113,
+        "actual_positive_count": 1642
+      },
+      "threshold": 0.39461574792861936,
+      "client_count": 3,
+      "rounds": 3,
+      "local_epochs": 1,
+      "batch_size": 256,
+      "dirichlet_alpha": 5.0,
+      "class_counts": [
+        63492,
+        7834
+      ],
+      "class_weights": [
+        0.5616928339004517,
+        4.552335739135742
+      ],
+      "dp_noise_multiplier": null,
+      "dp_max_grad_norm": null,
+      "dp_delta_total": null,
+      "dp_delta_per_round": null,
+      "client_epsilon_basic_composition_bound": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_client_epsilon_basic_composition_bound": 0.0,
+      "validation_probability_summary": {
+        "min": 0.1353229284286499,
+        "p01": 0.19009601607918739,
+        "p05": 0.23318302407860755,
+        "p25": 0.32093949615955353,
+        "p50": 0.41363731026649475,
+        "p75": 0.5297682732343674,
+        "p95": 0.6826029360294342,
+        "p99": 0.8146974050998688,
+        "max": 0.9604923725128174
+      },
+      "test_probability_summary": {
+        "min": 0.13663889467716217,
+        "p01": 0.18815152898430823,
+        "p05": 0.23056586012244223,
+        "p25": 0.31966181844472885,
+        "p50": 0.4098402261734009,
+        "p75": 0.5216018557548523,
+        "p95": 0.6730826884508133,
+        "p99": 0.7673993402719499,
+        "max": 0.922050416469574
+      },
+      "round_history": [
+        {
+          "round": 1,
+          "validation_pr_auc": 0.22973961385363745,
+          "validation_f2": 0.4408569704284852,
+          "validation_threshold": 0.4379488918185234,
+          "validation_predicted_positive_count": 9046,
+          "max_client_epsilon": 0.0
+        },
+        {
+          "round": 2,
+          "validation_pr_auc": 0.24073740540622,
+          "validation_f2": 0.44878311307779706,
+          "validation_threshold": 0.3905953407287598,
+          "validation_predicted_positive_count": 9199,
+          "max_client_epsilon": 0.0
+        },
+        {
+          "round": 3,
+          "validation_pr_auc": 0.24536075976898064,
+          "validation_f2": 0.4508816120906801,
+          "validation_threshold": 0.39461574792861936,
+          "validation_predicted_positive_count": 8356,
+          "max_client_epsilon": 0.0
+        }
+      ],
+      "partition_sizes": [
+        27186,
+        20367,
+        23773
+      ],
+      "partition_positive_rates": [
+        0.1207606856470242,
+        0.1485245740658909,
+        0.06419046817818534
+      ],
+      "condition": "federated_no_dp_non_iid",
+      "model_path": "/home/Work/federated-readmission-platform/experiments/results/ablation_multiseed/seed_42/federated_no_dp_non_iid/artifacts/federated_model.pt",
+      "reused_existing_reference": false
+    },
+    "federated_dp_non_iid": {
+      "experiment_type": "federated_fedavg",
+      "random_state": 42,
+      "deterministic_training": true,
+      "dp_enabled": true,
+      "client_partition": "dirichlet",
+      "test_metrics": {
+        "pr_auc": 0.16775881356203698,
+        "roc_auc": 0.6083121464570037,
+        "precision": 0.122931654676259,
+        "recall": 0.8325213154689404,
+        "f1": 0.21422974455414512,
+        "f2": 0.38642017186793304,
+        "confusion_matrix": [
+          [
+            3713,
+            9753
+          ],
+          [
+            275,
+            1367
+          ]
+        ],
+        "predicted_positive_count": 11120,
+        "actual_positive_count": 1642
+      },
+      "threshold": 0.01964491555467248,
+      "client_count": 3,
+      "rounds": 3,
+      "local_epochs": 1,
+      "batch_size": 256,
+      "dirichlet_alpha": 5.0,
+      "class_counts": [
+        63492,
+        7834
+      ],
+      "class_weights": [
+        0.5616928339004517,
+        4.552335739135742
+      ],
+      "dp_noise_multiplier": 1.1,
+      "dp_max_grad_norm": 1.0,
+      "dp_delta_total": 1e-05,
+      "dp_delta_per_round": 3.3333333333333337e-06,
+      "client_epsilon_basic_composition_bound": [
+        3.1336371235715754,
+        3.47967084296023,
+        3.3042575025093583
+      ],
+      "max_client_epsilon_basic_composition_bound": 3.47967084296023,
+      "validation_probability_summary": {
+        "min": 0.0044598993845283985,
+        "p01": 0.011186148272827268,
+        "p05": 0.013738329382613301,
+        "p25": 0.01953791454434395,
+        "p50": 0.026015356183052063,
+        "p75": 0.03552889730781317,
+        "p95": 0.06222859658300875,
+        "p99": 0.11113909840583802,
+        "max": 0.21159310638904572
+      },
+      "test_probability_summary": {
+        "min": 0.00294251786544919,
+        "p01": 0.011230892362073064,
+        "p05": 0.013499821769073606,
+        "p25": 0.019316676538437605,
+        "p50": 0.025597508996725082,
+        "p75": 0.03494685795158148,
+        "p95": 0.05988465975970029,
+        "p99": 0.09406448453664784,
+        "max": 0.1964334398508072
+      },
+      "round_history": [
+        {
+          "round": 1,
+          "validation_pr_auc": 0.15123734792366378,
+          "validation_f2": 0.41257844957128964,
+          "validation_threshold": 0.014334673061966896,
+          "validation_predicted_positive_count": 15102,
+          "max_client_epsilon": 1.1598902809867433
+        },
+        {
+          "round": 2,
+          "validation_pr_auc": 0.18641632863510602,
+          "validation_f2": 0.41854786694923063,
+          "validation_threshold": 0.016046912828460335,
+          "validation_predicted_positive_count": 14182,
+          "max_client_epsilon": 2.3197805619734866
+        },
+        {
+          "round": 3,
+          "validation_pr_auc": 0.2039366341646354,
+          "validation_f2": 0.42330835004750345,
+          "validation_threshold": 0.01964491555467248,
+          "validation_predicted_positive_count": 11422,
+          "max_client_epsilon": 3.47967084296023
+        }
+      ],
+      "partition_sizes": [
+        27186,
+        20367,
+        23773
+      ],
+      "partition_positive_rates": [
+        0.1207606856470242,
+        0.1485245740658909,
+        0.06419046817818534
+      ],
+      "condition": "federated_dp_non_iid",
+      "model_path": "/home/Work/federated-readmission-platform/experiments/results/ablation_multiseed/seed_42/federated_dp_non_iid/artifacts/federated_model.pt",
+      "reused_existing_reference": false
+    },
+    "federated_no_dp_iid": {
+      "experiment_type": "federated_fedavg",
+      "random_state": 42,
+      "deterministic_training": true,
+      "dp_enabled": false,
+      "client_partition": "iid",
+      "test_metrics": {
+        "pr_auc": 0.2045060257760687,
+        "roc_auc": 0.6666212672941986,
+        "precision": 0.14530788457168825,
+        "recall": 0.7789281364190013,
+        "f1": 0.24492531597089237,
+        "f2": 0.41607026675341574,
+        "confusion_matrix": [
+          [
+            5943,
+            7523
+          ],
+          [
+            363,
+            1279
+          ]
+        ],
+        "predicted_positive_count": 8802,
+        "actual_positive_count": 1642
+      },
+      "threshold": 0.3855230516195297,
+      "client_count": 3,
+      "rounds": 3,
+      "local_epochs": 1,
+      "batch_size": 256,
+      "dirichlet_alpha": null,
+      "class_counts": [
+        63492,
+        7834
+      ],
+      "class_weights": [
+        0.5616928339004517,
+        4.552335739135742
+      ],
+      "dp_noise_multiplier": null,
+      "dp_max_grad_norm": null,
+      "dp_delta_total": null,
+      "dp_delta_per_round": null,
+      "client_epsilon_basic_composition_bound": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_client_epsilon_basic_composition_bound": 0.0,
+      "validation_probability_summary": {
+        "min": 0.13813546299934387,
+        "p01": 0.19455164209008216,
+        "p05": 0.23577482476830483,
+        "p25": 0.32592807710170746,
+        "p50": 0.42404720187187195,
+        "p75": 0.5485978573560715,
+        "p95": 0.6986460268497466,
+        "p99": 0.829877436161042,
+        "max": 0.9650706052780151
+      },
+      "test_probability_summary": {
+        "min": 0.12839797139167786,
+        "p01": 0.19115867584943771,
+        "p05": 0.23216591030359268,
+        "p25": 0.3239830583333969,
+        "p50": 0.4182945042848587,
+        "p75": 0.5397125780582428,
+        "p95": 0.6904553055763244,
+        "p99": 0.7835715293884278,
+        "max": 0.9272107481956482
+      },
+      "round_history": [
+        {
+          "round": 1,
+          "validation_pr_auc": 0.23105935868531935,
+          "validation_f2": 0.4407930637240041,
+          "validation_threshold": 0.4606827165186405,
+          "validation_predicted_positive_count": 8969,
+          "max_client_epsilon": 0.0
+        },
+        {
+          "round": 2,
+          "validation_pr_auc": 0.24004721251649452,
+          "validation_f2": 0.44900422450211225,
+          "validation_threshold": 0.45797784984111783,
+          "validation_predicted_positive_count": 9046,
+          "max_client_epsilon": 0.0
+        },
+        {
+          "round": 3,
+          "validation_pr_auc": 0.2458044897976273,
+          "validation_f2": 0.4535304767652384,
+          "validation_threshold": 0.3855230516195297,
+          "validation_predicted_positive_count": 9046,
+          "max_client_epsilon": 0.0
+        }
+      ],
+      "partition_sizes": [
+        23776,
+        23775,
+        23775
+      ],
+      "partition_positive_rates": [
+        0.10943808882907133,
+        0.11125131440588854,
+        0.1088117770767613
+      ],
+      "condition": "federated_no_dp_iid",
+      "model_path": "/home/Work/federated-readmission-platform/experiments/results/ablation_multiseed/seed_42/federated_no_dp_iid/artifacts/federated_model.pt",
+      "reused_existing_reference": false
+    },
+    "federated_dp_iid": {
+      "experiment_type": "federated_fedavg",
+      "random_state": 42,
+      "deterministic_training": true,
+      "dp_enabled": true,
+      "client_partition": "iid",
+      "test_metrics": {
+        "pr_auc": 0.16689964874728677,
+        "roc_auc": 0.6072290062236412,
+        "precision": 0.12438866845067824,
+        "recall": 0.8209500609013398,
+        "f1": 0.21604295215962818,
+        "f2": 0.38724504452743463,
+        "confusion_matrix": [
+          [
+            3977,
+            9489
+          ],
+          [
+            294,
+            1348
+          ]
+        ],
+        "predicted_positive_count": 10837,
+        "actual_positive_count": 1642
+      },
+      "threshold": 0.02013996304012835,
+      "client_count": 3,
+      "rounds": 3,
+      "local_epochs": 1,
+      "batch_size": 256,
+      "dirichlet_alpha": null,
+      "class_counts": [
+        63492,
+        7834
+      ],
+      "class_weights": [
+        0.5616928339004517,
+        4.552335739135742
+      ],
+      "dp_noise_multiplier": 1.1,
+      "dp_max_grad_norm": 1.0,
+      "dp_delta_total": 1e-05,
+      "dp_delta_per_round": 3.3333333333333337e-06,
+      "client_epsilon_basic_composition_bound": [
+        3.3042575025093583,
+        3.3042575025093583,
+        3.3042575025093583
+      ],
+      "max_client_epsilon_basic_composition_bound": 3.3042575025093583,
+      "validation_probability_summary": {
+        "min": 0.0049121929332613945,
+        "p01": 0.011255838749930263,
+        "p05": 0.013805190473794937,
+        "p25": 0.01953787449747324,
+        "p50": 0.026052813045680523,
+        "p75": 0.03552845399826765,
+        "p95": 0.06175860613584512,
+        "p99": 0.10845547951757913,
+        "max": 0.2043091058731079
+      },
+      "test_probability_summary": {
+        "min": 0.0032220007851719856,
+        "p01": 0.011313113793730735,
+        "p05": 0.013586203148588539,
+        "p25": 0.019344632048159838,
+        "p50": 0.02567135076969862,
+        "p75": 0.034906405955553055,
+        "p95": 0.05970601122826338,
+        "p99": 0.09333671718835838,
+        "max": 0.19732297956943512
+      },
+      "round_history": [
+        {
+          "round": 1,
+          "validation_pr_auc": 0.1471051544692758,
+          "validation_f2": 0.41213648015557325,
+          "validation_threshold": 0.01351720503065735,
+          "validation_predicted_positive_count": 15102,
+          "max_client_epsilon": 1.1014191675031195
+        },
+        {
+          "round": 2,
+          "validation_pr_auc": 0.1839303299920177,
+          "validation_f2": 0.4175856491692398,
+          "validation_threshold": 0.018359705433249475,
+          "validation_predicted_positive_count": 12879,
+          "max_client_epsilon": 2.202838335006239
+        },
+        {
+          "round": 3,
+          "validation_pr_auc": 0.20301524584194724,
+          "validation_f2": 0.4222329524116101,
+          "validation_threshold": 0.02013996304012835,
+          "validation_predicted_positive_count": 11115,
+          "max_client_epsilon": 3.3042575025093583
+        }
+      ],
+      "partition_sizes": [
+        23776,
+        23775,
+        23775
+      ],
+      "partition_positive_rates": [
+        0.10943808882907133,
+        0.11125131440588854,
+        0.1088117770767613
+      ],
+      "condition": "federated_dp_iid",
+      "model_path": "/home/Work/federated-readmission-platform/experiments/results/ablation_multiseed/seed_42/federated_dp_iid/artifacts/federated_model.pt",
+      "reused_existing_reference": false
+    }
+  },
+  "123": {
+    "centralized_nn": {
+      "experiment_type": "centralized_neural_network",
+      "condition": "centralized_nn",
+      "random_state": 123,
+      "dp_enabled": false,
+      "client_partition": "not_applicable",
+      "epochs": 3,
+      "batch_size": 256,
+      "threshold": 0.40966217041015623,
+      "class_counts": [
+        63492,
+        7834
+      ],
+      "class_weights": [
+        0.5616928339004517,
+        4.552335739135742
+      ],
+      "test_metrics": {
+        "pr_auc": 0.2173219948283347,
+        "roc_auc": 0.6715955174153592,
+        "precision": 0.14382632293080055,
+        "recall": 0.7746650426309378,
+        "f1": 0.24260919320999427,
+        "f2": 0.41266545548922917,
+        "confusion_matrix": [
+          [
+            5894,
+            7572
+          ],
+          [
+            370,
+            1272
+          ]
+        ],
+        "predicted_positive_count": 8844,
+        "actual_positive_count": 1642
+      },
+      "model_path": "/home/Work/federated-readmission-platform/experiments/results/ablation_multiseed/seed_123/centralized_nn/centralized_nn_model.pt",
+      "reused_existing_reference": false
+    },
+    "federated_no_dp_non_iid": {
+      "experiment_type": "federated_fedavg",
+      "random_state": 123,
+      "deterministic_training": true,
+      "dp_enabled": false,
+      "client_partition": "dirichlet",
+      "test_metrics": {
+        "pr_auc": 0.20271143464548708,
+        "roc_auc": 0.6662123337469401,
+        "precision": 0.14357150794532725,
+        "recall": 0.7868453105968332,
+        "f1": 0.242834320082699,
+        "f2": 0.4149804072717929,
+        "confusion_matrix": [
+          [
+            5759,
+            7707
+          ],
+          [
+            350,
+            1292
+          ]
+        ],
+        "predicted_positive_count": 8999,
+        "actual_positive_count": 1642
+      },
+      "threshold": 0.3691270649433136,
+      "client_count": 3,
+      "rounds": 3,
+      "local_epochs": 1,
+      "batch_size": 256,
+      "dirichlet_alpha": 5.0,
+      "class_counts": [
+        63492,
+        7834
+      ],
+      "class_weights": [
+        0.5616928339004517,
+        4.552335739135742
+      ],
+      "dp_noise_multiplier": null,
+      "dp_max_grad_norm": null,
+      "dp_delta_total": null,
+      "dp_delta_per_round": null,
+      "client_epsilon_basic_composition_bound": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_client_epsilon_basic_composition_bound": 0.0,
+      "validation_probability_summary": {
+        "min": 0.13537107408046722,
+        "p01": 0.19732029348611832,
+        "p05": 0.23594210520386696,
+        "p25": 0.32115402817726135,
+        "p50": 0.40267622470855713,
+        "p75": 0.5100599974393845,
+        "p95": 0.6816014647483825,
+        "p99": 0.8046928691864024,
+        "max": 0.9495469331741333
+      },
+      "test_probability_summary": {
+        "min": 0.13197463750839233,
+        "p01": 0.19488391503691674,
+        "p05": 0.23375373929739,
+        "p25": 0.31922227144241333,
+        "p50": 0.4007171541452408,
+        "p75": 0.5015918910503387,
+        "p95": 0.6728890389204025,
+        "p99": 0.7653633362054827,
+        "max": 0.9032355546951294
+      },
+      "round_history": [
+        {
+          "round": 1,
+          "validation_pr_auc": 0.22992762487420088,
+          "validation_f2": 0.4387598597721297,
+          "validation_threshold": 0.40115190744400026,
+          "validation_predicted_positive_count": 10732,
+          "max_client_epsilon": 0.0
+        },
+        {
+          "round": 2,
+          "validation_pr_auc": 0.23950116507147462,
+          "validation_f2": 0.4477392836171462,
+          "validation_threshold": 0.3983406400680542,
+          "validation_predicted_positive_count": 9506,
+          "max_client_epsilon": 0.0
+        },
+        {
+          "round": 3,
+          "validation_pr_auc": 0.24408946857387653,
+          "validation_f2": 0.45326795431441724,
+          "validation_threshold": 0.3691270649433136,
+          "validation_predicted_positive_count": 9199,
+          "max_client_epsilon": 0.0
+        }
+      ],
+      "partition_sizes": [
+        19734,
+        34200,
+        17392
+      ],
+      "partition_positive_rates": [
+        0.17609202391811088,
+        0.050029239766081875,
+        0.15225390984360626
+      ],
+      "condition": "federated_no_dp_non_iid",
+      "model_path": "/home/Work/federated-readmission-platform/experiments/results/ablation_multiseed/seed_123/federated_no_dp_non_iid/artifacts/federated_model.pt",
+      "reused_existing_reference": false
+    },
+    "federated_dp_non_iid": {
+      "experiment_type": "federated_fedavg",
+      "random_state": 123,
+      "deterministic_training": true,
+      "dp_enabled": true,
+      "client_partition": "dirichlet",
+      "test_metrics": {
+        "pr_auc": 0.16850525757062407,
+        "roc_auc": 0.6038506461801302,
+        "precision": 0.12317534690935304,
+        "recall": 0.8325213154689404,
+        "f1": 0.21459968602825746,
+        "f2": 0.3869013925053776,
+        "confusion_matrix": [
+          [
+            3735,
+            9731
+          ],
+          [
+            275,
+            1367
+          ]
+        ],
+        "predicted_positive_count": 11098,
+        "actual_positive_count": 1642
+      },
+      "threshold": 0.018386670537292957,
+      "client_count": 3,
+      "rounds": 3,
+      "local_epochs": 1,
+      "batch_size": 256,
+      "dirichlet_alpha": 5.0,
+      "class_counts": [
+        63492,
+        7834
+      ],
+      "class_weights": [
+        0.5616928339004517,
+        4.552335739135742
+      ],
+      "dp_noise_multiplier": 1.1,
+      "dp_max_grad_norm": 1.0,
+      "dp_delta_total": 1e-05,
+      "dp_delta_per_round": 3.3333333333333337e-06,
+      "client_epsilon_basic_composition_bound": [
+        3.512632199351728,
+        3.0015445357566217,
+        3.707018851213256
+      ],
+      "max_client_epsilon_basic_composition_bound": 3.707018851213256,
+      "validation_probability_summary": {
+        "min": 0.003563006641343236,
+        "p01": 0.011037450041621924,
+        "p05": 0.013419303065165877,
+        "p25": 0.018298976588994265,
+        "p50": 0.02356788609176874,
+        "p75": 0.03075477248057723,
+        "p95": 0.05004556197673082,
+        "p99": 0.08338463298976426,
+        "max": 0.1772228628396988
+      },
+      "test_probability_summary": {
+        "min": 0.002558276755735278,
+        "p01": 0.011054548751562834,
+        "p05": 0.01322332345880568,
+        "p25": 0.018041014205664396,
+        "p50": 0.023340982384979725,
+        "p75": 0.030539256986230612,
+        "p95": 0.04825296085327864,
+        "p99": 0.07231528550386429,
+        "max": 0.15925820171833038
+      },
+      "round_history": [
+        {
+          "round": 1,
+          "validation_pr_auc": 0.14040289271883089,
+          "validation_f2": 0.4109342685010341,
+          "validation_threshold": 0.033324389457702636,
+          "validation_predicted_positive_count": 14718,
+          "max_client_epsilon": 1.2356729504044186
+        },
+        {
+          "round": 2,
+          "validation_pr_auc": 0.1843871377364563,
+          "validation_f2": 0.4165637809274532,
+          "validation_threshold": 0.017063266467303037,
+          "validation_predicted_positive_count": 12725,
+          "max_client_epsilon": 2.471345900808837
+        },
+        {
+          "round": 3,
+          "validation_pr_auc": 0.2006438643786471,
+          "validation_f2": 0.4217249023540589,
+          "validation_threshold": 0.018386670537292957,
+          "validation_predicted_positive_count": 11422,
+          "max_client_epsilon": 3.707018851213256
+        }
+      ],
+      "partition_sizes": [
+        19734,
+        34200,
+        17392
+      ],
+      "partition_positive_rates": [
+        0.17609202391811088,
+        0.050029239766081875,
+        0.15225390984360626
+      ],
+      "condition": "federated_dp_non_iid",
+      "model_path": "/home/Work/federated-readmission-platform/experiments/results/ablation_multiseed/seed_123/federated_dp_non_iid/artifacts/federated_model.pt",
+      "reused_existing_reference": false
+    },
+    "federated_no_dp_iid": {
+      "experiment_type": "federated_fedavg",
+      "random_state": 123,
+      "deterministic_training": true,
+      "dp_enabled": false,
+      "client_partition": "iid",
+      "test_metrics": {
+        "pr_auc": 0.20740597543545825,
+        "roc_auc": 0.6692106596610979,
+        "precision": 0.14553723706651506,
+        "recall": 0.7795371498172959,
+        "f1": 0.2452812110759797,
+        "f2": 0.41658530234980146,
+        "confusion_matrix": [
+          [
+            5951,
+            7515
+          ],
+          [
+            362,
+            1280
+          ]
+        ],
+        "predicted_positive_count": 8795,
+        "actual_positive_count": 1642
+      },
+      "threshold": 0.43150257498025896,
+      "client_count": 3,
+      "rounds": 3,
+      "local_epochs": 1,
+      "batch_size": 256,
+      "dirichlet_alpha": null,
+      "class_counts": [
+        63492,
+        7834
+      ],
+      "class_weights": [
+        0.5616928339004517,
+        4.552335739135742
+      ],
+      "dp_noise_multiplier": null,
+      "dp_max_grad_norm": null,
+      "dp_delta_total": null,
+      "dp_delta_per_round": null,
+      "client_epsilon_basic_composition_bound": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_client_epsilon_basic_composition_bound": 0.0,
+      "validation_probability_summary": {
+        "min": 0.144790381193161,
+        "p01": 0.224118894636631,
+        "p05": 0.26931445896625517,
+        "p25": 0.3689920902252197,
+        "p50": 0.4682920277118683,
+        "p75": 0.5850104838609695,
+        "p95": 0.7207793176174161,
+        "p99": 0.8394905674457552,
+        "max": 0.9667356610298157
+      },
+      "test_probability_summary": {
+        "min": 0.1581335812807083,
+        "p01": 0.2211092084646225,
+        "p05": 0.2668476790189743,
+        "p25": 0.36664529144763947,
+        "p50": 0.46438078582286835,
+        "p75": 0.5773551166057587,
+        "p95": 0.7130236089229584,
+        "p99": 0.7971949732303621,
+        "max": 0.9264642000198364
+      },
+      "round_history": [
+        {
+          "round": 1,
+          "validation_pr_auc": 0.23415150622664946,
+          "validation_f2": 0.4437039635215714,
+          "validation_threshold": 0.4307299219071865,
+          "validation_predicted_positive_count": 9582,
+          "max_client_epsilon": 0.0
+        },
+        {
+          "round": 2,
+          "validation_pr_auc": 0.24072849670228075,
+          "validation_f2": 0.44689197344598675,
+          "validation_threshold": 0.4185587814450264,
+          "validation_predicted_positive_count": 9046,
+          "max_client_epsilon": 0.0
+        },
+        {
+          "round": 3,
+          "validation_pr_auc": 0.24746466691146474,
+          "validation_f2": 0.45021122510561257,
+          "validation_threshold": 0.43150257498025896,
+          "validation_predicted_positive_count": 9046,
+          "max_client_epsilon": 0.0
+        }
+      ],
+      "partition_sizes": [
+        23776,
+        23775,
+        23775
+      ],
+      "partition_positive_rates": [
+        0.10922779273216689,
+        0.10965299684542587,
+        0.11062039957939011
+      ],
+      "condition": "federated_no_dp_iid",
+      "model_path": "/home/Work/federated-readmission-platform/experiments/results/ablation_multiseed/seed_123/federated_no_dp_iid/artifacts/federated_model.pt",
+      "reused_existing_reference": false
+    },
+    "federated_dp_iid": {
+      "experiment_type": "federated_fedavg",
+      "random_state": 123,
+      "deterministic_training": true,
+      "dp_enabled": true,
+      "client_partition": "iid",
+      "test_metrics": {
+        "pr_auc": 0.17122432706363627,
+        "roc_auc": 0.6063985662994255,
+        "precision": 0.12186411149825783,
+        "recall": 0.8520097442143727,
+        "f1": 0.21322969059594574,
+        "f2": 0.3875775709219858,
+        "confusion_matrix": [
+          [
+            3385,
+            10081
+          ],
+          [
+            243,
+            1399
+          ]
+        ],
+        "predicted_positive_count": 11480,
+        "actual_positive_count": 1642
+      },
+      "threshold": 0.020607662312686445,
+      "client_count": 3,
+      "rounds": 3,
+      "local_epochs": 1,
+      "batch_size": 256,
+      "dirichlet_alpha": null,
+      "class_counts": [
+        63492,
+        7834
+      ],
+      "class_weights": [
+        0.5616928339004517,
+        4.552335739135742
+      ],
+      "dp_noise_multiplier": 1.1,
+      "dp_max_grad_norm": 1.0,
+      "dp_delta_total": 1e-05,
+      "dp_delta_per_round": 3.3333333333333337e-06,
+      "client_epsilon_basic_composition_bound": [
+        3.3042575025093583,
+        3.3042575025093583,
+        3.3042575025093583
+      ],
+      "max_client_epsilon_basic_composition_bound": 3.3042575025093583,
+      "validation_probability_summary": {
+        "min": 0.004647187422960997,
+        "p01": 0.012906912611797453,
+        "p05": 0.015532567026093602,
+        "p25": 0.021096264477819204,
+        "p50": 0.02720961719751358,
+        "p75": 0.03578162472695112,
+        "p95": 0.05950736142694947,
+        "p99": 0.10226890727877624,
+        "max": 0.20385080575942993
+      },
+      "test_probability_summary": {
+        "min": 0.00303685013204813,
+        "p01": 0.012819864144548774,
+        "p05": 0.015334709314629436,
+        "p25": 0.020858234725892544,
+        "p50": 0.02693021669983864,
+        "p75": 0.035345807671546936,
+        "p95": 0.056818635016679754,
+        "p99": 0.08771133288741122,
+        "max": 0.18932420015335083
+      },
+      "round_history": [
+        {
+          "round": 1,
+          "validation_pr_auc": 0.1450925327607998,
+          "validation_f2": 0.4110847260181908,
+          "validation_threshold": 0.015801365626975893,
+          "validation_predicted_positive_count": 14795,
+          "max_client_epsilon": 1.1014191675031195
+        },
+        {
+          "round": 2,
+          "validation_pr_auc": 0.19003457155021544,
+          "validation_f2": 0.41835256506318996,
+          "validation_threshold": 0.019743543537333607,
+          "validation_predicted_positive_count": 12495,
+          "max_client_epsilon": 2.202838335006239
+        },
+        {
+          "round": 3,
+          "validation_pr_auc": 0.2044505617241686,
+          "validation_f2": 0.42268094572921516,
+          "validation_threshold": 0.020607662312686445,
+          "validation_predicted_positive_count": 11805,
+          "max_client_epsilon": 3.3042575025093583
+        }
+      ],
+      "partition_sizes": [
+        23776,
+        23775,
+        23775
+      ],
+      "partition_positive_rates": [
+        0.10922779273216689,
+        0.10965299684542587,
+        0.11062039957939011
+      ],
+      "condition": "federated_dp_iid",
+      "model_path": "/home/Work/federated-readmission-platform/experiments/results/ablation_multiseed/seed_123/federated_dp_iid/artifacts/federated_model.pt",
+      "reused_existing_reference": false
+    }
+  },
+  "2025": {
+    "centralized_nn": {
+      "experiment_type": "centralized_neural_network",
+      "condition": "centralized_nn",
+      "random_state": 2025,
+      "dp_enabled": false,
+      "client_partition": "not_applicable",
+      "epochs": 3,
+      "batch_size": 256,
+      "threshold": 0.4154327690601349,
+      "class_counts": [
+        63492,
+        7834
+      ],
+      "class_weights": [
+        0.5616928339004517,
+        4.552335739135742
+      ],
+      "test_metrics": {
+        "pr_auc": 0.21229115665964257,
+        "roc_auc": 0.6702715034734478,
+        "precision": 0.1428413732200022,
+        "recall": 0.7880633373934226,
+        "f1": 0.24184655639659844,
+        "f2": 0.41402700454341845,
+        "confusion_matrix": [
+          [
+            5701,
+            7765
+          ],
+          [
+            348,
+            1294
+          ]
+        ],
+        "predicted_positive_count": 9059,
+        "actual_positive_count": 1642
+      },
+      "model_path": "/home/Work/federated-readmission-platform/experiments/results/ablation_multiseed/seed_2025/centralized_nn/centralized_nn_model.pt",
+      "reused_existing_reference": false
+    },
+    "federated_no_dp_non_iid": {
+      "experiment_type": "federated_fedavg",
+      "random_state": 2025,
+      "deterministic_training": true,
+      "dp_enabled": false,
+      "client_partition": "dirichlet",
+      "test_metrics": {
+        "pr_auc": 0.20281248713604633,
+        "roc_auc": 0.6660309548494309,
+        "precision": 0.1462932837555194,
+        "recall": 0.7667478684531059,
+        "f1": 0.24570647931303669,
+        "f2": 0.41485435613549493,
+        "confusion_matrix": [
+          [
+            6119,
+            7347
+          ],
+          [
+            383,
+            1259
+          ]
+        ],
+        "predicted_positive_count": 8606,
+        "actual_positive_count": 1642
+      },
+      "threshold": 0.4069029979407787,
+      "client_count": 3,
+      "rounds": 3,
+      "local_epochs": 1,
+      "batch_size": 256,
+      "dirichlet_alpha": 5.0,
+      "class_counts": [
+        63492,
+        7834
+      ],
+      "class_weights": [
+        0.5616928339004517,
+        4.552335739135742
+      ],
+      "dp_noise_multiplier": null,
+      "dp_max_grad_norm": null,
+      "dp_delta_total": null,
+      "dp_delta_per_round": null,
+      "client_epsilon_basic_composition_bound": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_client_epsilon_basic_composition_bound": 0.0,
+      "validation_probability_summary": {
+        "min": 0.10992332547903061,
+        "p01": 0.18637677788734436,
+        "p05": 0.24579024985432624,
+        "p25": 0.3433571085333824,
+        "p50": 0.4360733926296234,
+        "p75": 0.5528986006975174,
+        "p95": 0.7065596908330916,
+        "p99": 0.8291007131338122,
+        "max": 0.9575783014297485
+      },
+      "test_probability_summary": {
+        "min": 0.1003698855638504,
+        "p01": 0.1838829582929611,
+        "p05": 0.24202857464551925,
+        "p25": 0.3412627503275871,
+        "p50": 0.4321643263101578,
+        "p75": 0.5440690070390701,
+        "p95": 0.6981749087572098,
+        "p99": 0.7832128894329071,
+        "max": 0.9255861043930054
+      },
+      "round_history": [
+        {
+          "round": 1,
+          "validation_pr_auc": 0.23352532021925862,
+          "validation_f2": 0.44287959029273116,
+          "validation_threshold": 0.4048021841049194,
+          "validation_predicted_positive_count": 9659,
+          "max_client_epsilon": 0.0
+        },
+        {
+          "round": 2,
+          "validation_pr_auc": 0.241197321155806,
+          "validation_f2": 0.4492815133693082,
+          "validation_threshold": 0.4136866666376591,
+          "validation_predicted_positive_count": 8969,
+          "max_client_epsilon": 0.0
+        },
+        {
+          "round": 3,
+          "validation_pr_auc": 0.24638652223175725,
+          "validation_f2": 0.4501223990208078,
+          "validation_threshold": 0.4069029979407787,
+          "validation_predicted_positive_count": 8816,
+          "max_client_epsilon": 0.0
+        }
+      ],
+      "partition_sizes": [
+        15478,
+        20520,
+        35328
+      ],
+      "partition_positive_rates": [
+        0.17153378989533533,
+        0.1316764132553606,
+        0.07011435688405797
+      ],
+      "condition": "federated_no_dp_non_iid",
+      "model_path": "/home/Work/federated-readmission-platform/experiments/results/ablation_multiseed/seed_2025/federated_no_dp_non_iid/artifacts/federated_model.pt",
+      "reused_existing_reference": false
+    },
+    "federated_dp_non_iid": {
+      "experiment_type": "federated_fedavg",
+      "random_state": 2025,
+      "deterministic_training": true,
+      "dp_enabled": true,
+      "client_partition": "dirichlet",
+      "test_metrics": {
+        "pr_auc": 0.1665995480598452,
+        "roc_auc": 0.6038766963596502,
+        "precision": 0.11858627858627858,
+        "recall": 0.8684531059683313,
+        "f1": 0.20867783712592375,
+        "f2": 0.38347765288011615,
+        "confusion_matrix": [
+          [
+            2867,
+            10599
+          ],
+          [
+            216,
+            1426
+          ]
+        ],
+        "predicted_positive_count": 12025,
+        "actual_positive_count": 1642
+      },
+      "threshold": 0.014878794383257628,
+      "client_count": 3,
+      "rounds": 3,
+      "local_epochs": 1,
+      "batch_size": 256,
+      "dirichlet_alpha": 5.0,
+      "class_counts": [
+        63492,
+        7834
+      ],
+      "class_weights": [
+        0.5616928339004517,
+        4.552335739135742
+      ],
+      "dp_noise_multiplier": 1.1,
+      "dp_max_grad_norm": 1.0,
+      "dp_delta_total": 1e-05,
+      "dp_delta_per_round": 3.3333333333333337e-06,
+      "client_epsilon_basic_composition_bound": [
+        3.873761688351919,
+        3.4627446091177223,
+        2.9928390031010648
+      ],
+      "max_client_epsilon_basic_composition_bound": 3.873761688351919,
+      "validation_probability_summary": {
+        "min": 0.0020440814550966024,
+        "p01": 0.009072679793462157,
+        "p05": 0.011117470124736429,
+        "p25": 0.01614032220095396,
+        "p50": 0.021865926682949066,
+        "p75": 0.030468427576124668,
+        "p95": 0.0550916602835059,
+        "p99": 0.09865899987518792,
+        "max": 0.19056454300880432
+      },
+      "test_probability_summary": {
+        "min": 0.0023493829648941755,
+        "p01": 0.008925168998539448,
+        "p05": 0.011083042062819005,
+        "p25": 0.015831352211534977,
+        "p50": 0.021613030694425106,
+        "p75": 0.0300524877384305,
+        "p95": 0.05370253510773182,
+        "p99": 0.08719127394258978,
+        "max": 0.18059684336185455
+      },
+      "round_history": [
+        {
+          "round": 1,
+          "validation_pr_auc": 0.16735167065699416,
+          "validation_f2": 0.4151350291623781,
+          "validation_threshold": 0.021330874338746073,
+          "validation_predicted_positive_count": 12879,
+          "max_client_epsilon": 1.2912538961173063
+        },
+        {
+          "round": 2,
+          "validation_pr_auc": 0.18827241759978816,
+          "validation_f2": 0.42026688481006186,
+          "validation_threshold": 0.016490621706470848,
+          "validation_predicted_positive_count": 12035,
+          "max_client_epsilon": 2.5825077922346127
+        },
+        {
+          "round": 3,
+          "validation_pr_auc": 0.19838732129092634,
+          "validation_f2": 0.4222032793461365,
+          "validation_threshold": 0.014878794383257628,
+          "validation_predicted_positive_count": 12419,
+          "max_client_epsilon": 3.873761688351919
+        }
+      ],
+      "partition_sizes": [
+        15478,
+        20520,
+        35328
+      ],
+      "partition_positive_rates": [
+        0.17153378989533533,
+        0.1316764132553606,
+        0.07011435688405797
+      ],
+      "condition": "federated_dp_non_iid",
+      "model_path": "/home/Work/federated-readmission-platform/experiments/results/ablation_multiseed/seed_2025/federated_dp_non_iid/artifacts/federated_model.pt",
+      "reused_existing_reference": false
+    },
+    "federated_no_dp_iid": {
+      "experiment_type": "federated_fedavg",
+      "random_state": 2025,
+      "deterministic_training": true,
+      "dp_enabled": false,
+      "client_partition": "iid",
+      "test_metrics": {
+        "pr_auc": 0.20470273877870915,
+        "roc_auc": 0.6683375490001163,
+        "precision": 0.14245477196403422,
+        "recall": 0.8008526187576127,
+        "f1": 0.24188356479352524,
+        "f2": 0.4161655801000063,
+        "confusion_matrix": [
+          [
+            5550,
+            7916
+          ],
+          [
+            327,
+            1315
+          ]
+        ],
+        "predicted_positive_count": 9231,
+        "actual_positive_count": 1642
+      },
+      "threshold": 0.4000666140019894,
+      "client_count": 3,
+      "rounds": 3,
+      "local_epochs": 1,
+      "batch_size": 256,
+      "dirichlet_alpha": null,
+      "class_counts": [
+        63492,
+        7834
+      ],
+      "class_weights": [
+        0.5616928339004517,
+        4.552335739135742
+      ],
+      "dp_noise_multiplier": null,
+      "dp_max_grad_norm": null,
+      "dp_delta_total": null,
+      "dp_delta_per_round": null,
+      "client_epsilon_basic_composition_bound": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_client_epsilon_basic_composition_bound": 0.0,
+      "validation_probability_summary": {
+        "min": 0.12144657969474792,
+        "p01": 0.20152031928300856,
+        "p05": 0.2516090556979179,
+        "p25": 0.3488830626010895,
+        "p50": 0.44750624895095825,
+        "p75": 0.5686733424663544,
+        "p95": 0.7089319944381713,
+        "p99": 0.8235154366493227,
+        "max": 0.9539164900779724
+      },
+      "test_probability_summary": {
+        "min": 0.12755000591278076,
+        "p01": 0.19747632801532744,
+        "p05": 0.2485518790781498,
+        "p25": 0.3468727692961693,
+        "p50": 0.4428592920303345,
+        "p75": 0.5602958053350449,
+        "p95": 0.7000111132860184,
+        "p99": 0.779637526869774,
+        "max": 0.9263110756874084
+      },
+      "round_history": [
+        {
+          "round": 1,
+          "validation_pr_auc": 0.234604212581023,
+          "validation_f2": 0.4427942794279428,
+          "validation_threshold": 0.4102333502471447,
+          "validation_predicted_positive_count": 10656,
+          "max_client_epsilon": 0.0
+        },
+        {
+          "round": 2,
+          "validation_pr_auc": 0.24226424139469946,
+          "validation_f2": 0.45021122510561257,
+          "validation_threshold": 0.39868701219558716,
+          "validation_predicted_positive_count": 9046,
+          "max_client_epsilon": 0.0
+        },
+        {
+          "round": 3,
+          "validation_pr_auc": 0.2466302495304105,
+          "validation_f2": 0.4533120981537191,
+          "validation_threshold": 0.4000666140019894,
+          "validation_predicted_positive_count": 9429,
+          "max_client_epsilon": 0.0
+        }
+      ],
+      "partition_sizes": [
+        23776,
+        23775,
+        23775
+      ],
+      "partition_positive_rates": [
+        0.11141487213997309,
+        0.10868559411146161,
+        0.1094006309148265
+      ],
+      "condition": "federated_no_dp_iid",
+      "model_path": "/home/Work/federated-readmission-platform/experiments/results/ablation_multiseed/seed_2025/federated_no_dp_iid/artifacts/federated_model.pt",
+      "reused_existing_reference": false
+    },
+    "federated_dp_iid": {
+      "experiment_type": "federated_fedavg",
+      "random_state": 2025,
+      "deterministic_training": true,
+      "dp_enabled": true,
+      "client_partition": "iid",
+      "test_metrics": {
+        "pr_auc": 0.16783654149768612,
+        "roc_auc": 0.606577570831614,
+        "precision": 0.11868275187479622,
+        "recall": 0.8867235079171741,
+        "f1": 0.20934579439252338,
+        "f2": 0.38649394775960927,
+        "confusion_matrix": [
+          [
+            2654,
+            10812
+          ],
+          [
+            186,
+            1456
+          ]
+        ],
+        "predicted_positive_count": 12268,
+        "actual_positive_count": 1642
+      },
+      "threshold": 0.016629345854744317,
+      "client_count": 3,
+      "rounds": 3,
+      "local_epochs": 1,
+      "batch_size": 256,
+      "dirichlet_alpha": null,
+      "class_counts": [
+        63492,
+        7834
+      ],
+      "class_weights": [
+        0.5616928339004517,
+        4.552335739135742
+      ],
+      "dp_noise_multiplier": 1.1,
+      "dp_max_grad_norm": 1.0,
+      "dp_delta_total": 1e-05,
+      "dp_delta_per_round": 3.3333333333333337e-06,
+      "client_epsilon_basic_composition_bound": [
+        3.3042575025093583,
+        3.3042575025093583,
+        3.3042575025093583
+      ],
+      "max_client_epsilon_basic_composition_bound": 3.3042575025093583,
+      "validation_probability_summary": {
+        "min": 0.00304541178047657,
+        "p01": 0.01047930920496583,
+        "p05": 0.01276860460639,
+        "p25": 0.01850564731284976,
+        "p50": 0.02498435042798519,
+        "p75": 0.0349551672115922,
+        "p95": 0.0631245277822017,
+        "p99": 0.11045350499451162,
+        "max": 0.20330452919006348
+      },
+      "test_probability_summary": {
+        "min": 0.003204796463251114,
+        "p01": 0.010316148828715087,
+        "p05": 0.012732595019042493,
+        "p25": 0.01809634454548359,
+        "p50": 0.024709642864763737,
+        "p75": 0.0343553377315402,
+        "p95": 0.061343952640891077,
+        "p99": 0.09874932594597341,
+        "max": 0.18880116939544678
+      },
+      "round_history": [
+        {
+          "round": 1,
+          "validation_pr_auc": 0.1662404760237119,
+          "validation_f2": 0.41484923193627915,
+          "validation_threshold": 0.01348175338935107,
+          "validation_predicted_positive_count": 13568,
+          "max_client_epsilon": 1.1014191675031195
+        },
+        {
+          "round": 2,
+          "validation_pr_auc": 0.18857782522996838,
+          "validation_f2": 0.4203638526743667,
+          "validation_threshold": 0.015313027752563359,
+          "validation_predicted_positive_count": 12649,
+          "max_client_epsilon": 2.202838335006239
+        },
+        {
+          "round": 3,
+          "validation_pr_auc": 0.19906373314701686,
+          "validation_f2": 0.42408169335250084,
+          "validation_threshold": 0.016629345854744317,
+          "validation_predicted_positive_count": 12649,
+          "max_client_epsilon": 3.3042575025093583
+        }
+      ],
+      "partition_sizes": [
+        23776,
+        23775,
+        23775
+      ],
+      "partition_positive_rates": [
+        0.11141487213997309,
+        0.10868559411146161,
+        0.1094006309148265
+      ],
+      "condition": "federated_dp_iid",
+      "model_path": "/home/Work/federated-readmission-platform/experiments/results/ablation_multiseed/seed_2025/federated_dp_iid/artifacts/federated_model.pt",
+      "reused_existing_reference": false
+    }
+  },
+  "7": {
+    "centralized_nn": {
+      "experiment_type": "centralized_neural_network",
+      "condition": "centralized_nn",
+      "random_state": 7,
+      "dp_enabled": false,
+      "client_partition": "not_applicable",
+      "epochs": 3,
+      "batch_size": 256,
+      "threshold": 0.3700238913297653,
+      "class_counts": [
+        63492,
+        7834
+      ],
+      "class_weights": [
+        0.5616928339004517,
+        4.552335739135742
+      ],
+      "test_metrics": {
+        "pr_auc": 0.21668609793244642,
+        "roc_auc": 0.6747371193168774,
+        "precision": 0.14168355915928732,
+        "recall": 0.8087697929354446,
+        "f1": 0.24112573763050385,
+        "f2": 0.41653597641302303,
+        "confusion_matrix": [
+          [
+            5421,
+            8045
+          ],
+          [
+            314,
+            1328
+          ]
+        ],
+        "predicted_positive_count": 9373,
+        "actual_positive_count": 1642
+      },
+      "model_path": "/home/Work/federated-readmission-platform/experiments/results/ablation_multiseed/seed_7/centralized_nn/centralized_nn_model.pt",
+      "reused_existing_reference": false
+    },
+    "federated_no_dp_non_iid": {
+      "experiment_type": "federated_fedavg",
+      "random_state": 7,
+      "deterministic_training": true,
+      "dp_enabled": false,
+      "client_partition": "dirichlet",
+      "test_metrics": {
+        "pr_auc": 0.20437953154887872,
+        "roc_auc": 0.6660854521867949,
+        "precision": 0.14417350264074616,
+        "recall": 0.7813641900121803,
+        "f1": 0.24343041457167253,
+        "f2": 0.4147539923708541,
+        "confusion_matrix": [
+          [
+            5850,
+            7616
+          ],
+          [
+            359,
+            1283
+          ]
+        ],
+        "predicted_positive_count": 8899,
+        "actual_positive_count": 1642
+      },
+      "threshold": 0.3905623732507229,
+      "client_count": 3,
+      "rounds": 3,
+      "local_epochs": 1,
+      "batch_size": 256,
+      "dirichlet_alpha": 5.0,
+      "class_counts": [
+        63492,
+        7834
+      ],
+      "class_weights": [
+        0.5616928339004517,
+        4.552335739135742
+      ],
+      "dp_noise_multiplier": null,
+      "dp_max_grad_norm": null,
+      "dp_delta_total": null,
+      "dp_delta_per_round": null,
+      "client_epsilon_basic_composition_bound": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_client_epsilon_basic_composition_bound": 0.0,
+      "validation_probability_summary": {
+        "min": 0.12640172243118286,
+        "p01": 0.20036973908543587,
+        "p05": 0.24886560067534447,
+        "p25": 0.33771437406539917,
+        "p50": 0.425860196352005,
+        "p75": 0.5347506999969482,
+        "p95": 0.6776065081357956,
+        "p99": 0.8047163301706315,
+        "max": 0.945584237575531
+      },
+      "test_probability_summary": {
+        "min": 0.13288167119026184,
+        "p01": 0.1962979766726494,
+        "p05": 0.24524911120533943,
+        "p25": 0.3352797254920006,
+        "p50": 0.42204077541828156,
+        "p75": 0.5280664712190628,
+        "p95": 0.6677434146404265,
+        "p99": 0.7594552391767502,
+        "max": 0.9187588095664978
+      },
+      "round_history": [
+        {
+          "round": 1,
+          "validation_pr_auc": 0.23177102256540957,
+          "validation_f2": 0.44269450834660534,
+          "validation_threshold": 0.45024251520633696,
+          "validation_predicted_positive_count": 9429,
+          "max_client_epsilon": 0.0
+        },
+        {
+          "round": 2,
+          "validation_pr_auc": 0.23954402974928157,
+          "validation_f2": 0.449158568381133,
+          "validation_threshold": 0.36243374705314635,
+          "validation_predicted_positive_count": 9352,
+          "max_client_epsilon": 0.0
+        },
+        {
+          "round": 3,
+          "validation_pr_auc": 0.24672624472595497,
+          "validation_f2": 0.4550642797068365,
+          "validation_threshold": 0.3905623732507229,
+          "validation_predicted_positive_count": 9122,
+          "max_client_epsilon": 0.0
+        }
+      ],
+      "partition_sizes": [
+        22821,
+        27379,
+        21126
+      ],
+      "partition_positive_rates": [
+        0.17580298847552692,
+        0.09850615435187553,
+        0.053251917069014484
+      ],
+      "condition": "federated_no_dp_non_iid",
+      "model_path": "/home/Work/federated-readmission-platform/experiments/results/ablation_multiseed/seed_7/federated_no_dp_non_iid/artifacts/federated_model.pt",
+      "reused_existing_reference": false
+    },
+    "federated_dp_non_iid": {
+      "experiment_type": "federated_fedavg",
+      "random_state": 7,
+      "deterministic_training": true,
+      "dp_enabled": true,
+      "client_partition": "dirichlet",
+      "test_metrics": {
+        "pr_auc": 0.17560272672544078,
+        "roc_auc": 0.6202216689373137,
+        "precision": 0.12370952086826083,
+        "recall": 0.853836784409257,
+        "f1": 0.21610789980732178,
+        "f2": 0.39159823473548966,
+        "confusion_matrix": [
+          [
+            3535,
+            9931
+          ],
+          [
+            240,
+            1402
+          ]
+        ],
+        "predicted_positive_count": 11333,
+        "actual_positive_count": 1642
+      },
+      "threshold": 0.017917483374476434,
+      "client_count": 3,
+      "rounds": 3,
+      "local_epochs": 1,
+      "batch_size": 256,
+      "dirichlet_alpha": 5.0,
+      "class_counts": [
+        63492,
+        7834
+      ],
+      "class_weights": [
+        0.5616928339004517,
+        4.552335739135742
+      ],
+      "dp_noise_multiplier": 1.1,
+      "dp_max_grad_norm": 1.0,
+      "dp_delta_total": 1e-05,
+      "dp_delta_per_round": 3.3333333333333337e-06,
+      "client_epsilon_basic_composition_bound": [
+        3.3314101104885223,
+        3.1336371235715754,
+        3.4322558783750594
+      ],
+      "max_client_epsilon_basic_composition_bound": 3.4322558783750594,
+      "validation_probability_summary": {
+        "min": 0.0010475566377863288,
+        "p01": 0.010462261131033301,
+        "p05": 0.012755465181544422,
+        "p25": 0.01815185695886612,
+        "p50": 0.02432156912982464,
+        "p75": 0.03392049763351679,
+        "p95": 0.06281995251774786,
+        "p99": 0.11056772530078895,
+        "max": 0.1806657612323761
+      },
+      "test_probability_summary": {
+        "min": 0.0009703028481453657,
+        "p01": 0.010420053666457534,
+        "p05": 0.012731086602434516,
+        "p25": 0.01791968708857894,
+        "p50": 0.024100339971482754,
+        "p75": 0.0333350095897913,
+        "p95": 0.060191111639142036,
+        "p99": 0.09816901728510861,
+        "max": 0.17476211488246918
+      },
+      "round_history": [
+        {
+          "round": 1,
+          "validation_pr_auc": 0.17100748327829063,
+          "validation_f2": 0.4156349487088787,
+          "validation_threshold": 0.020109410211443902,
+          "validation_predicted_positive_count": 12265,
+          "max_client_epsilon": 1.1440852927916865
+        },
+        {
+          "round": 2,
+          "validation_pr_auc": 0.19653039002166833,
+          "validation_f2": 0.4215644368454798,
+          "validation_threshold": 0.01872280640527606,
+          "validation_predicted_positive_count": 11192,
+          "max_client_epsilon": 2.288170585583373
+        },
+        {
+          "round": 3,
+          "validation_pr_auc": 0.20929079094352895,
+          "validation_f2": 0.4260534000834376,
+          "validation_threshold": 0.017917483374476434,
+          "validation_predicted_positive_count": 11652,
+          "max_client_epsilon": 3.4322558783750594
+        }
+      ],
+      "partition_sizes": [
+        22821,
+        27379,
+        21126
+      ],
+      "partition_positive_rates": [
+        0.17580298847552692,
+        0.09850615435187553,
+        0.053251917069014484
+      ],
+      "condition": "federated_dp_non_iid",
+      "model_path": "/home/Work/federated-readmission-platform/experiments/results/ablation_multiseed/seed_7/federated_dp_non_iid/artifacts/federated_model.pt",
+      "reused_existing_reference": false
+    },
+    "federated_no_dp_iid": {
+      "experiment_type": "federated_fedavg",
+      "random_state": 7,
+      "deterministic_training": true,
+      "dp_enabled": false,
+      "client_partition": "iid",
+      "test_metrics": {
+        "pr_auc": 0.20597668762372628,
+        "roc_auc": 0.6694283324285116,
+        "precision": 0.1465260261407934,
+        "recall": 0.7783191230207065,
+        "f1": 0.24662292551138557,
+        "f2": 0.41792020928711576,
+        "confusion_matrix": [
+          [
+            6022,
+            7444
+          ],
+          [
+            364,
+            1278
+          ]
+        ],
+        "predicted_positive_count": 8722,
+        "actual_positive_count": 1642
+      },
+      "threshold": 0.4300850260257721,
+      "client_count": 3,
+      "rounds": 3,
+      "local_epochs": 1,
+      "batch_size": 256,
+      "dirichlet_alpha": null,
+      "class_counts": [
+        63492,
+        7834
+      ],
+      "class_weights": [
+        0.5616928339004517,
+        4.552335739135742
+      ],
+      "dp_noise_multiplier": null,
+      "dp_max_grad_norm": null,
+      "dp_delta_total": null,
+      "dp_delta_per_round": null,
+      "client_epsilon_basic_composition_bound": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_client_epsilon_basic_composition_bound": 0.0,
+      "validation_probability_summary": {
+        "min": 0.1360270082950592,
+        "p01": 0.21442547529935838,
+        "p05": 0.26722965985536573,
+        "p25": 0.36677873134613037,
+        "p50": 0.46293267607688904,
+        "p75": 0.5698933303356171,
+        "p95": 0.6993882089853286,
+        "p99": 0.8176865577697756,
+        "max": 0.9491637945175171
+      },
+      "test_probability_summary": {
+        "min": 0.13410083949565887,
+        "p01": 0.21098676547408104,
+        "p05": 0.2634109392762184,
+        "p25": 0.3636980876326561,
+        "p50": 0.458291232585907,
+        "p75": 0.5627361536026001,
+        "p95": 0.6909504413604736,
+        "p99": 0.7760247987508774,
+        "max": 0.9131888151168823
+      },
+      "round_history": [
+        {
+          "round": 1,
+          "validation_pr_auc": 0.23257071156841533,
+          "validation_f2": 0.44370029300962743,
+          "validation_threshold": 0.4511772692203522,
+          "validation_predicted_positive_count": 9199,
+          "max_client_epsilon": 0.0
+        },
+        {
+          "round": 2,
+          "validation_pr_auc": 0.24052830450503548,
+          "validation_f2": 0.44859316935055743,
+          "validation_threshold": 0.3930608926713467,
+          "validation_predicted_positive_count": 9429,
+          "max_client_epsilon": 0.0
+        },
+        {
+          "round": 3,
+          "validation_pr_auc": 0.2471226850789503,
+          "validation_f2": 0.4541301169590643,
+          "validation_threshold": 0.4300850260257721,
+          "validation_predicted_positive_count": 8892,
+          "max_client_epsilon": 0.0
+        }
+      ],
+      "partition_sizes": [
+        23776,
+        23775,
+        23775
+      ],
+      "partition_positive_rates": [
+        0.11082604306864065,
+        0.10809674027339643,
+        0.11057833859095689
+      ],
+      "condition": "federated_no_dp_iid",
+      "model_path": "/home/Work/federated-readmission-platform/experiments/results/ablation_multiseed/seed_7/federated_no_dp_iid/artifacts/federated_model.pt",
+      "reused_existing_reference": false
+    },
+    "federated_dp_iid": {
+      "experiment_type": "federated_fedavg",
+      "random_state": 7,
+      "deterministic_training": true,
+      "dp_enabled": true,
+      "client_partition": "iid",
+      "test_metrics": {
+        "pr_auc": 0.1737305037563102,
+        "roc_auc": 0.6186767937945578,
+        "precision": 0.12400936599423631,
+        "recall": 0.8386114494518879,
+        "f1": 0.21606778597206966,
+        "f2": 0.38959936622906294,
+        "confusion_matrix": [
+          [
+            3739,
+            9727
+          ],
+          [
+            265,
+            1377
+          ]
+        ],
+        "predicted_positive_count": 11104,
+        "actual_positive_count": 1642
+      },
+      "threshold": 0.021164964558556675,
+      "client_count": 3,
+      "rounds": 3,
+      "local_epochs": 1,
+      "batch_size": 256,
+      "dirichlet_alpha": null,
+      "class_counts": [
+        63492,
+        7834
+      ],
+      "class_weights": [
+        0.5616928339004517,
+        4.552335739135742
+      ],
+      "dp_noise_multiplier": 1.1,
+      "dp_max_grad_norm": 1.0,
+      "dp_delta_total": 1e-05,
+      "dp_delta_per_round": 3.3333333333333337e-06,
+      "client_epsilon_basic_composition_bound": [
+        3.3042575025093583,
+        3.3042575025093583,
+        3.3042575025093583
+      ],
+      "max_client_epsilon_basic_composition_bound": 3.3042575025093583,
+      "validation_probability_summary": {
+        "min": 0.0010361706372350454,
+        "p01": 0.012126134177669882,
+        "p05": 0.014831663528457283,
+        "p25": 0.02103555714711547,
+        "p50": 0.02795248944312334,
+        "p75": 0.038537539541721344,
+        "p95": 0.06773141287267206,
+        "p99": 0.11039186239242556,
+        "max": 0.17991304397583008
+      },
+      "test_probability_summary": {
+        "min": 0.0009387482423335314,
+        "p01": 0.012098524337634444,
+        "p05": 0.014727732446044684,
+        "p25": 0.020808817353099585,
+        "p50": 0.027774833142757416,
+        "p75": 0.03780154138803482,
+        "p95": 0.06518098935484885,
+        "p99": 0.10177981518208987,
+        "max": 0.17715367674827576
+      },
+      "round_history": [
+        {
+          "round": 1,
+          "validation_pr_auc": 0.1682636174450306,
+          "validation_f2": 0.4151056496328488,
+          "validation_threshold": 0.017812695670872927,
+          "validation_predicted_positive_count": 12495,
+          "max_client_epsilon": 1.1014191675031195
+        },
+        {
+          "round": 2,
+          "validation_pr_auc": 0.19266208115626474,
+          "validation_f2": 0.4203692864364391,
+          "validation_threshold": 0.02077565498650074,
+          "validation_predicted_positive_count": 11269,
+          "max_client_epsilon": 2.202838335006239
+        },
+        {
+          "round": 3,
+          "validation_pr_auc": 0.2051411549971034,
+          "validation_f2": 0.42594742953657766,
+          "validation_threshold": 0.021164964558556675,
+          "validation_predicted_positive_count": 11422,
+          "max_client_epsilon": 3.3042575025093583
+        }
+      ],
+      "partition_sizes": [
+        23776,
+        23775,
+        23775
+      ],
+      "partition_positive_rates": [
+        0.11082604306864065,
+        0.10809674027339643,
+        0.11057833859095689
+      ],
+      "condition": "federated_dp_iid",
+      "model_path": "/home/Work/federated-readmission-platform/experiments/results/ablation_multiseed/seed_7/federated_dp_iid/artifacts/federated_model.pt",
+      "reused_existing_reference": false
+    }
+  },
+  "99": {
+    "centralized_nn": {
+      "experiment_type": "centralized_neural_network",
+      "condition": "centralized_nn",
+      "random_state": 99,
+      "dp_enabled": false,
+      "client_partition": "not_applicable",
+      "epochs": 3,
+      "batch_size": 256,
+      "threshold": 0.40897230714559557,
+      "class_counts": [
+        63492,
+        7834
+      ],
+      "class_weights": [
+        0.5616928339004517,
+        4.552335739135742
+      ],
+      "test_metrics": {
+        "pr_auc": 0.21551641189157963,
+        "roc_auc": 0.6744676853854695,
+        "precision": 0.14456485308904032,
+        "recall": 0.7880633373934226,
+        "f1": 0.24431228169545927,
+        "f2": 0.4169083059475482,
+        "confusion_matrix": [
+          [
+            5809,
+            7657
+          ],
+          [
+            348,
+            1294
+          ]
+        ],
+        "predicted_positive_count": 8951,
+        "actual_positive_count": 1642
+      },
+      "model_path": "/home/Work/federated-readmission-platform/experiments/results/ablation_multiseed/seed_99/centralized_nn/centralized_nn_model.pt",
+      "reused_existing_reference": false
+    },
+    "federated_no_dp_non_iid": {
+      "experiment_type": "federated_fedavg",
+      "random_state": 99,
+      "deterministic_training": true,
+      "dp_enabled": false,
+      "client_partition": "dirichlet",
+      "test_metrics": {
+        "pr_auc": 0.20505038348045834,
+        "roc_auc": 0.6684409808760928,
+        "precision": 0.1454855195911414,
+        "recall": 0.7801461632155907,
+        "f1": 0.24523786733033406,
+        "f2": 0.41663956286996684,
+        "confusion_matrix": [
+          [
+            5942,
+            7524
+          ],
+          [
+            361,
+            1281
+          ]
+        ],
+        "predicted_positive_count": 8805,
+        "actual_positive_count": 1642
+      },
+      "threshold": 0.4032926480472089,
+      "client_count": 3,
+      "rounds": 3,
+      "local_epochs": 1,
+      "batch_size": 256,
+      "dirichlet_alpha": 5.0,
+      "class_counts": [
+        63492,
+        7834
+      ],
+      "class_weights": [
+        0.5616928339004517,
+        4.552335739135742
+      ],
+      "dp_noise_multiplier": null,
+      "dp_max_grad_norm": null,
+      "dp_delta_total": null,
+      "dp_delta_per_round": null,
+      "client_epsilon_basic_composition_bound": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_client_epsilon_basic_composition_bound": 0.0,
+      "validation_probability_summary": {
+        "min": 0.12992000579833984,
+        "p01": 0.206129100471735,
+        "p05": 0.25551941692829133,
+        "p25": 0.34920188039541245,
+        "p50": 0.4345400184392929,
+        "p75": 0.546095684170723,
+        "p95": 0.695060259103775,
+        "p99": 0.8159605246782304,
+        "max": 0.9563037157058716
+      },
+      "test_probability_summary": {
+        "min": 0.14303003251552582,
+        "p01": 0.20383747100830077,
+        "p05": 0.25488152652978896,
+        "p25": 0.3470386192202568,
+        "p50": 0.43077705800533295,
+        "p75": 0.537144124507904,
+        "p95": 0.6871293306350708,
+        "p99": 0.7734033435583114,
+        "max": 0.9136254191398621
+      },
+      "round_history": [
+        {
+          "round": 1,
+          "validation_pr_auc": 0.23212968237595805,
+          "validation_f2": 0.4421482638471705,
+          "validation_threshold": 0.4238388626277447,
+          "validation_predicted_positive_count": 9122,
+          "max_client_epsilon": 0.0
+        },
+        {
+          "round": 2,
+          "validation_pr_auc": 0.23922124771853973,
+          "validation_f2": 0.45050761421319796,
+          "validation_threshold": 0.4128172338008881,
+          "validation_predicted_positive_count": 9812,
+          "max_client_epsilon": 0.0
+        },
+        {
+          "round": 3,
+          "validation_pr_auc": 0.244613267371615,
+          "validation_f2": 0.45382889710786395,
+          "validation_threshold": 0.4032926480472089,
+          "validation_predicted_positive_count": 8969,
+          "max_client_epsilon": 0.0
+        }
+      ],
+      "partition_sizes": [
+        21512,
+        31075,
+        18739
+      ],
+      "partition_positive_rates": [
+        0.13559873558943844,
+        0.07456154465004022,
+        0.13874806553177865
+      ],
+      "condition": "federated_no_dp_non_iid",
+      "model_path": "/home/Work/federated-readmission-platform/experiments/results/ablation_multiseed/seed_99/federated_no_dp_non_iid/artifacts/federated_model.pt",
+      "reused_existing_reference": false
+    },
+    "federated_dp_non_iid": {
+      "experiment_type": "federated_fedavg",
+      "random_state": 99,
+      "deterministic_training": true,
+      "dp_enabled": true,
+      "client_partition": "dirichlet",
+      "test_metrics": {
+        "pr_auc": 0.1662245547326821,
+        "roc_auc": 0.6096197433586967,
+        "precision": 0.12375213598345175,
+        "recall": 0.8380024360535931,
+        "f1": 0.2156570801661312,
+        "f2": 0.38898626109572004,
+        "confusion_matrix": [
+          [
+            3723,
+            9743
+          ],
+          [
+            266,
+            1376
+          ]
+        ],
+        "predicted_positive_count": 11119,
+        "actual_positive_count": 1642
+      },
+      "threshold": 0.017361333882436155,
+      "client_count": 3,
+      "rounds": 3,
+      "local_epochs": 1,
+      "batch_size": 256,
+      "dirichlet_alpha": 5.0,
+      "class_counts": [
+        63492,
+        7834
+      ],
+      "class_weights": [
+        0.5616928339004517,
+        4.552335739135742
+      ],
+      "dp_noise_multiplier": 1.1,
+      "dp_max_grad_norm": 1.0,
+      "dp_delta_total": 1e-05,
+      "dp_delta_per_round": 3.3333333333333337e-06,
+      "client_epsilon_basic_composition_bound": [
+        3.401183504576637,
+        3.0377284901228254,
+        3.5850106855334603
+      ],
+      "max_client_epsilon_basic_composition_bound": 3.5850106855334603,
+      "validation_probability_summary": {
+        "min": 0.005383370444178581,
+        "p01": 0.010126765184104443,
+        "p05": 0.012435768591240048,
+        "p25": 0.01725097931921482,
+        "p50": 0.02274454291909933,
+        "p75": 0.03102201735600829,
+        "p95": 0.05325867980718611,
+        "p99": 0.08215471610426915,
+        "max": 0.15148118138313293
+      },
+      "test_probability_summary": {
+        "min": 0.007021080702543259,
+        "p01": 0.010098094781860708,
+        "p05": 0.012268387293443084,
+        "p25": 0.01709353970363736,
+        "p50": 0.02244488801807165,
+        "p75": 0.030332437716424465,
+        "p95": 0.052263073250651354,
+        "p99": 0.07868015229702001,
+        "max": 0.14918702840805054
+      },
+      "round_history": [
+        {
+          "round": 1,
+          "validation_pr_auc": 0.14803748177259812,
+          "validation_f2": 0.41220484788745015,
+          "validation_threshold": 0.05423641636967659,
+          "validation_predicted_positive_count": 14795,
+          "max_client_epsilon": 1.1950035618444868
+        },
+        {
+          "round": 2,
+          "validation_pr_auc": 0.18170340763006415,
+          "validation_f2": 0.4182620074637716,
+          "validation_threshold": 0.017223601527512074,
+          "validation_predicted_positive_count": 13109,
+          "max_client_epsilon": 2.3900071236889735
+        },
+        {
+          "round": 3,
+          "validation_pr_auc": 0.19984894129352182,
+          "validation_f2": 0.42357225799641085,
+          "validation_threshold": 0.017361333882436155,
+          "validation_predicted_positive_count": 11422,
+          "max_client_epsilon": 3.5850106855334603
+        }
+      ],
+      "partition_sizes": [
+        21512,
+        31075,
+        18739
+      ],
+      "partition_positive_rates": [
+        0.13559873558943844,
+        0.07456154465004022,
+        0.13874806553177865
+      ],
+      "condition": "federated_dp_non_iid",
+      "model_path": "/home/Work/federated-readmission-platform/experiments/results/ablation_multiseed/seed_99/federated_dp_non_iid/artifacts/federated_model.pt",
+      "reused_existing_reference": false
+    },
+    "federated_no_dp_iid": {
+      "experiment_type": "federated_fedavg",
+      "random_state": 99,
+      "deterministic_training": true,
+      "dp_enabled": false,
+      "client_partition": "iid",
+      "test_metrics": {
+        "pr_auc": 0.2057624061103476,
+        "roc_auc": 0.6692133958344678,
+        "precision": 0.1466575716234652,
+        "recall": 0.7856272838002436,
+        "f1": 0.24717378808200804,
+        "f2": 0.41981254881541263,
+        "confusion_matrix": [
+          [
+            5960,
+            7506
+          ],
+          [
+            352,
+            1290
+          ]
+        ],
+        "predicted_positive_count": 8796,
+        "actual_positive_count": 1642
+      },
+      "threshold": 0.4243929383158684,
+      "client_count": 3,
+      "rounds": 3,
+      "local_epochs": 1,
+      "batch_size": 256,
+      "dirichlet_alpha": null,
+      "class_counts": [
+        63492,
+        7834
+      ],
+      "class_weights": [
+        0.5616928339004517,
+        4.552335739135742
+      ],
+      "dp_noise_multiplier": null,
+      "dp_max_grad_norm": null,
+      "dp_delta_total": null,
+      "dp_delta_per_round": null,
+      "client_epsilon_basic_composition_bound": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_client_epsilon_basic_composition_bound": 0.0,
+      "validation_probability_summary": {
+        "min": 0.14013174176216125,
+        "p01": 0.22115906953811645,
+        "p05": 0.26711228489875793,
+        "p25": 0.3636532947421074,
+        "p50": 0.4588386118412018,
+        "p75": 0.5755942016839981,
+        "p95": 0.7222060710191727,
+        "p99": 0.8390909892320634,
+        "max": 0.9715283513069153
+      },
+      "test_probability_summary": {
+        "min": 0.15666672587394714,
+        "p01": 0.22103008717298508,
+        "p05": 0.2640697628259659,
+        "p25": 0.36177491396665573,
+        "p50": 0.45528973639011383,
+        "p75": 0.5667905360460281,
+        "p95": 0.7147167712450027,
+        "p99": 0.800083464384079,
+        "max": 0.9342918992042542
+      },
+      "round_history": [
+        {
+          "round": 1,
+          "validation_pr_auc": 0.2316264727907696,
+          "validation_f2": 0.4446428571428571,
+          "validation_threshold": 0.43983589082956315,
+          "validation_predicted_positive_count": 9276,
+          "max_client_epsilon": 0.0
+        },
+        {
+          "round": 2,
+          "validation_pr_auc": 0.23755333027513967,
+          "validation_f2": 0.45182507703247216,
+          "validation_threshold": 0.4085202792286873,
+          "validation_predicted_positive_count": 9352,
+          "max_client_epsilon": 0.0
+        },
+        {
+          "round": 3,
+          "validation_pr_auc": 0.24385873310863643,
+          "validation_f2": 0.4547383738555751,
+          "validation_threshold": 0.4243929383158684,
+          "validation_predicted_positive_count": 8969,
+          "max_client_epsilon": 0.0
+        }
+      ],
+      "partition_sizes": [
+        23776,
+        23775,
+        23775
+      ],
+      "partition_positive_rates": [
+        0.11040545087483176,
+        0.1091062039957939,
+        0.10998948475289169
+      ],
+      "condition": "federated_no_dp_iid",
+      "model_path": "/home/Work/federated-readmission-platform/experiments/results/ablation_multiseed/seed_99/federated_no_dp_iid/artifacts/federated_model.pt",
+      "reused_existing_reference": false
+    },
+    "federated_dp_iid": {
+      "experiment_type": "federated_fedavg",
+      "random_state": 99,
+      "deterministic_training": true,
+      "dp_enabled": true,
+      "client_partition": "iid",
+      "test_metrics": {
+        "pr_auc": 0.16701092571310533,
+        "roc_auc": 0.6107754034928587,
+        "precision": 0.11986588432523052,
+        "recall": 0.8708891595615104,
+        "f1": 0.210727969348659,
+        "f2": 0.38652827332684614,
+        "confusion_matrix": [
+          [
+            2966,
+            10500
+          ],
+          [
+            212,
+            1430
+          ]
+        ],
+        "predicted_positive_count": 11930,
+        "actual_positive_count": 1642
+      },
+      "threshold": 0.016565878614783286,
+      "client_count": 3,
+      "rounds": 3,
+      "local_epochs": 1,
+      "batch_size": 256,
+      "dirichlet_alpha": null,
+      "class_counts": [
+        63492,
+        7834
+      ],
+      "class_weights": [
+        0.5616928339004517,
+        4.552335739135742
+      ],
+      "dp_noise_multiplier": 1.1,
+      "dp_max_grad_norm": 1.0,
+      "dp_delta_total": 1e-05,
+      "dp_delta_per_round": 3.3333333333333337e-06,
+      "client_epsilon_basic_composition_bound": [
+        3.3042575025093583,
+        3.3042575025093583,
+        3.3042575025093583
+      ],
+      "max_client_epsilon_basic_composition_bound": 3.3042575025093583,
+      "validation_probability_summary": {
+        "min": 0.005002566613256931,
+        "p01": 0.010155339082702995,
+        "p05": 0.012528389459475875,
+        "p25": 0.017560762353241444,
+        "p50": 0.023177584633231163,
+        "p75": 0.03167180251330137,
+        "p95": 0.05487591866403816,
+        "p99": 0.0843111588060856,
+        "max": 0.15545757114887238
+      },
+      "test_probability_summary": {
+        "min": 0.006455909460783005,
+        "p01": 0.01015935219824314,
+        "p05": 0.012369619915261865,
+        "p25": 0.017339346930384636,
+        "p50": 0.022865841165184975,
+        "p75": 0.030931251123547554,
+        "p95": 0.053578014858067034,
+        "p99": 0.08066888369619848,
+        "max": 0.15022990107536316
+      },
+      "round_history": [
+        {
+          "round": 1,
+          "validation_pr_auc": 0.1500882609484671,
+          "validation_f2": 0.41213648015557325,
+          "validation_threshold": 0.028507615672424436,
+          "validation_predicted_positive_count": 15102,
+          "max_client_epsilon": 1.1014191675031195
+        },
+        {
+          "round": 2,
+          "validation_pr_auc": 0.1819025955475117,
+          "validation_f2": 0.4196775986659255,
+          "validation_threshold": 0.018668307363986968,
+          "validation_predicted_positive_count": 12265,
+          "max_client_epsilon": 2.202838335006239
+        },
+        {
+          "round": 3,
+          "validation_pr_auc": 0.19934962458162514,
+          "validation_f2": 0.42459290823314566,
+          "validation_threshold": 0.016565878614783286,
+          "validation_predicted_positive_count": 12189,
+          "max_client_epsilon": 3.3042575025093583
+        }
+      ],
+      "partition_sizes": [
+        23776,
+        23775,
+        23775
+      ],
+      "partition_positive_rates": [
+        0.11040545087483176,
+        0.1091062039957939,
+        0.10998948475289169
+      ],
+      "condition": "federated_dp_iid",
+      "model_path": "/home/Work/federated-readmission-platform/experiments/results/ablation_multiseed/seed_99/federated_dp_iid/artifacts/federated_model.pt",
+      "reused_existing_reference": false
+    }
+  }
+}

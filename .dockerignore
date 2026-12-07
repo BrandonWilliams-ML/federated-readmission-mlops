@@ -1,0 +1,12 @@
+.venv
+.git
+.pytest_cache
+__pycache__
+data/processed
+mlflow.db
+mlflow-data
+mlruns
+artifacts/*.joblib
+artifacts/*.pt
+artifacts/*.pth
+data/raw/*.csv

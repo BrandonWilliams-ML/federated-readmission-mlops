@@ -1,0 +1,14 @@
+numpy==1.26.4
+pandas==2.2.3
+scikit-learn==1.6.1
+scipy==1.15.2
+joblib==1.4.2
+mlflow==2.20.2
+fastapi==0.115.8
+uvicorn==0.34.0
+pydantic==2.10.6
+httpx==0.28.1
+pytest==8.3.4
+opacus==1.5.2
+SQLAlchemy>=2.0,<2.1
+

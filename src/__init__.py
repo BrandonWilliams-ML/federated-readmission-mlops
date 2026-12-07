@@ -1,0 +1,1 @@
+"""Federated readmission prediction platform."""

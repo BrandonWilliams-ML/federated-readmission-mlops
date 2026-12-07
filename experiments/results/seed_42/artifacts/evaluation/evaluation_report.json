@@ -1,0 +1,143 @@
+{
+  "evaluation": {
+    "test_rows": 15108,
+    "positive_test_rows": 1642,
+    "negative_test_rows": 13466,
+    "positive_rate": 0.10868414085252846,
+    "threshold_selection": "Previously selected using validation data",
+    "test_set_used_for_threshold_selection": false,
+    "patient_identifiers_exported": false
+  },
+  "models": {
+    "centralized": {
+      "threshold": 0.41624086890093365,
+      "pr_auc": 0.21151581057294455,
+      "roc_auc": 0.6707072560423302,
+      "precision": 0.14484149210261005,
+      "recall": 0.7874543239951279,
+      "f1": 0.24467783139369856,
+      "f2": 0.41723136495643753,
+      "brier_score": 0.22418760227977516,
+      "log_loss": 0.6417837862714239,
+      "confusion_matrix": [
+        [
+          5832,
+          7634
+        ],
+        [
+          349,
+          1293
+        ]
+      ],
+      "true_negatives": 5832,
+      "false_positives": 7634,
+      "false_negatives": 349,
+      "true_positives": 1293,
+      "predicted_positive_count": 8927,
+      "actual_positive_count": 1642,
+      "classification_report": {
+        "not_readmitted_within_30d": {
+          "precision": 0.9435366445558971,
+          "recall": 0.4330907470666865,
+          "f1-score": 0.5936784241868988,
+          "support": 13466.0
+        },
+        "readmitted_within_30d": {
+          "precision": 0.14484149210261005,
+          "recall": 0.7874543239951279,
+          "f1-score": 0.24467783139369856,
+          "support": 1642.0
+        },
+        "accuracy": 0.471604447974583,
+        "macro avg": {
+          "precision": 0.5441890683292536,
+          "recall": 0.6102725355309072,
+          "f1-score": 0.41917812779029867,
+          "support": 15108.0
+        },
+        "weighted avg": {
+          "precision": 0.8567311481084323,
+          "recall": 0.471604447974583,
+          "f1-score": 0.5557475946021467,
+          "support": 15108.0
+        }
+      },
+      "probability_summary": {
+        "min": 0.0015591959532717111,
+        "p01": 0.005024767083042294,
+        "p05": 0.27071829699364475,
+        "p25": 0.3679401590277549,
+        "p50": 0.44547342936284096,
+        "p75": 0.5433018396029063,
+        "p95": 0.7301772515761301,
+        "p99": 0.8522873288534768,
+        "max": 0.9802320234801138
+      }
+    },
+    "federated": {
+      "threshold": 0.01964491555467248,
+      "pr_auc": 0.16775881356203698,
+      "roc_auc": 0.6083121464570037,
+      "precision": 0.122931654676259,
+      "recall": 0.8325213154689404,
+      "f1": 0.21422974455414512,
+      "f2": 0.38642017186793304,
+      "brier_score": 0.10198084844187945,
+      "log_loss": 0.4022458166033036,
+      "confusion_matrix": [
+        [
+          3713,
+          9753
+        ],
+        [
+          275,
+          1367
+        ]
+      ],
+      "true_negatives": 3713,
+      "false_positives": 9753,
+      "false_negatives": 275,
+      "true_positives": 1367,
+      "predicted_positive_count": 11120,
+      "actual_positive_count": 1642,
+      "classification_report": {
+        "not_readmitted_within_30d": {
+          "precision": 0.9310431293881645,
+          "recall": 0.2757314718550423,
+          "f1-score": 0.425461212329552,
+          "support": 13466.0
+        },
+        "readmitted_within_30d": {
+          "precision": 0.122931654676259,
+          "recall": 0.8325213154689404,
+          "f1-score": 0.21422974455414512,
+          "support": 1642.0
+        },
+        "accuracy": 0.3362456976436325,
+        "macro avg": {
+          "precision": 0.5269873920322117,
+          "recall": 0.5541263936619913,
+          "f1-score": 0.3198454784418485,
+          "support": 15108.0
+        },
+        "weighted avg": {
+          "precision": 0.8432142280460313,
+          "recall": 0.3362456976436325,
+          "f1-score": 0.40250370173336336,
+          "support": 15108.0
+        }
+      },
+      "probability_summary": {
+        "min": 0.00294251786544919,
+        "p01": 0.011230892362073064,
+        "p05": 0.013499821769073606,
+        "p25": 0.019316676538437605,
+        "p50": 0.025597508996725082,
+        "p75": 0.03494685795158148,
+        "p95": 0.05988465975970029,
+        "p99": 0.09406448453664784,
+        "max": 0.1964334398508072
+      }
+    }
+  }
+}

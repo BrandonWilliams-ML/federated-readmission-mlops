@@ -1,0 +1,21 @@
+services:
+  pipeline:
+    build: .
+    command: ["sh", "-c", "python prepare_data.py && python train_centralized.py"]
+    environment:
+      MLFLOW_TRACKING_URI: sqlite:////app/mlflow-data/mlflow.db
+    volumes:
+      - ./data/raw:/app/data/raw:ro
+      - ./artifacts:/app/artifacts
+      - ./data/processed:/app/data/processed
+      - ./mlflow-data:/app/mlflow-data
+  api:
+    build: .
+    command: ["uvicorn", "api:app", "--host", "0.0.0.0", "--port", "8000"]
+    ports: ["8000:8000"]
+    volumes:
+      - ./artifacts:/app/artifacts:ro
+    depends_on:
+      pipeline:
+        condition: service_completed_successfully
+    profiles: ["inference"]

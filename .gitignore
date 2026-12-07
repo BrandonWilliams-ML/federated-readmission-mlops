@@ -1,0 +1,55 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.py[cod]
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# MLflow local tracking state
+mlflow.db*
+mlruns/
+mlflow-data/
+
+# Datasets and processed data
+data/raw/*.csv
+data/processed/
+
+# Generated model artifacts
+/artifacts/*
+!/artifacts/.gitkeep
+*.joblib
+*.pt
+*.pth
+*.onnx
+
+# Non-curated experiment outputs
+/experiments/results/ablation_seed_42/
+/experiments/results/ablation_smoke_test/
+/experiments/results/multiseed_results.csv
+/experiments/results/multiseed_summary.json
+/experiments/results/seed_7/
+/experiments/results/seed_99/
+/experiments/results/seed_123/
+/experiments/results/seed_2025/
+/experiments/results/ablation_multiseed/seed_*/
+
+# Do not publish row-level test predictions
+/experiments/results/**/test_predictions.csv
+
+# Development leftovers
+/backups/
+/experiments/debug/
+/experiments/run_ablation_single_seed_backup.py
+/project_review.txt
+/docs/INTERVIEW_DEEP_DIVE_OUTLINE.md
+
+# Operating system files
+.DS_Store
+Thumbs.db
